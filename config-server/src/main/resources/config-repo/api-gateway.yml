@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+security:
+  jwt:
+    secret: ${JWT_SECRET:very-secret-key-for-gateway-jwt-signing-2026}

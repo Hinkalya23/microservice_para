@@ -1,0 +1,14 @@
+.git
+.gitignore
+.idea
+.vscode
+.DS_Store
+.colima
+.docker
+**/target
+**/.mvn
+**/mvnw
+**/mvnw.cmd
+k8s
+README.md
+spec.pdf
