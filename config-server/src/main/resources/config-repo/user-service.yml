@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: ${USER_DB_URL:jdbc:postgresql://postgres:5432/user_db}
+    username: ${USER_DB_USER:postgres}
+    password: ${USER_DB_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+security:
+  jwt:
+    secret: ${JWT_SECRET:very-secret-key-for-gateway-jwt-signing-2026}
+    issuer: user-service
+    expiration-minutes: 120

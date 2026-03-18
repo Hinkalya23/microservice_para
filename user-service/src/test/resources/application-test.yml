@@ -1,0 +1,26 @@
+spring:
+  cloud:
+    config:
+      enabled: false
+  datasource:
+    url: jdbc:h2:mem:userdb;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+
+eureka:
+  client:
+    enabled: false
+
+  instance:
+    enabled: false
+
+security:
+  jwt:
+    secret: test-secret-key-1234567890
+    issuer: user-service
+    expiration-minutes: 120
